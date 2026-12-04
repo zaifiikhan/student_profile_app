@@ -1,0 +1,44 @@
+HOW TO RUN THIS PROJECT (Step by Step)
+======================================
+
+Ye ZIP tumhare pehle se bane hue project D:\student_profile_app ke
+upar lagane ke liye hai (taake Android/Gradle wali files tumhare apne
+Flutter version ki hi rahen).
+
+STEP 1: ZIP ko extract karo. Andar "student_profile_app" naam ka
+folder milega.
+
+STEP 2: Us folder ke ANDAR ki tamam files/folders (lib, assets,
+pubspec.yaml, README.md wagera) ko copy karke
+D:\student_profile_app mein paste karo.
+Windows "Replace the files in the destination" pooche to YES karna.
+
+STEP 3: Android Studio kholo > Open > D:\student_profile_app select karo.
+
+STEP 4 (SAB SE ZAROORI - RUN SE PEHLE):
+lib\data\profile_data.dart kholo aur wahan TODO wali 3 cheezen
+apni asal details se badal do:
+  1. phone        -> apna asal mobile number
+  2. githubUrl    -> apna asal GitHub profile link
+  3. linkedinUrl  -> apna asal LinkedIn profile link
+Projects ki descriptions bhi wahi file mein hain, chaho to edit kar lena.
+
+STEP 5: Android Studio ke Terminal mein ya CMD mein:
+  cd /d D:\student_profile_app
+  flutter pub get
+
+STEP 6: Phone USB se connect karo (USB Debugging ON), phir:
+  flutter run
+
+App phone pe chalegi. Splash -> Home -> neeche Bottom Navigation se
+Profile / Projects / Contact, aur Home ke Explore grid se
+Skills / Education kholo aur sab screens check karo.
+
+STEP 7 (APK banana ho to):
+  flutter build apk --release
+APK is jagah milega:
+  D:\student_profile_app\build\app\outputs\flutter-apk\app-release.apk
+
+NOTE: flutter doctor mein "Android license status unknown" wali
+warning ignore karni hai - wo naye cmdline-tools ki wajah se ek
+maloom bug hai, licenses asal mein accept hain aur app build hoti hai.
