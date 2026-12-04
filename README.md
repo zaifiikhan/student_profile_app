@@ -52,18 +52,15 @@ assets/fonts/ (Poppins family)
 The APK is created at `build/app/outputs/flutter-apk/app-release.apk`
 
 ## Screenshots
+<<<<<<< HEAD
 
 | Splash | Home | Profile |
-
 |---|---|---|
-
 | <img src="screenshots/splash.png" width="220"> | <img src="screenshots/home.png" width="220"> | <img src="screenshots/profile.png" width="220"> |
 
-
-
 | Skills | Education | Projects | Contact |
-
 |---|---|---|---|
-
 | <img src="screenshots/skills.png" width="220"> | <img src="screenshots/education.png" width="220"> | <img src="screenshots/projects.png" width="220"> | <img src="screenshots/contact.png" width="220"> |
 
+=======
+>>>>>>> 6ca40acd4e8b00029e036b35ac5082e5c28b6296
