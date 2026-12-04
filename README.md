@@ -47,4 +47,3 @@ assets/fonts/ (Poppins family)
    The APK is created at `build/app/outputs/flutter-apk/app-release.apk`
 
 ## Screenshots
-Add screenshots of the app (Splash, Home, Profile, Skills, Education, Projects, Contact) into the `screenshots/` folder and they will appear here.
